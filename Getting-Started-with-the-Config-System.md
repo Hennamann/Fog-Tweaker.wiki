@@ -3,7 +3,7 @@
 ## Generating and Locating the Config Files
 
 Fog World allows you to set different Fog Options for every biome (including biomes from other mods). This system utilizes JSON.
-To get started you need to start Minecraft with Fog World installed once and get to the main menu, this will generate JSON files for each biome inside the Config/Fogworld/biomes folder in your Minecraft folder. 
+To get started you need to start Minecraft with Fog World installed once, and get to the main menu, this will generate JSON files for each biome inside the Config/Fogworld/biomes folder in your Minecraft folder. If you add a mod that adds biomes later configs will be generated for it the first time the mod loads.
 
 ```bash
 .
@@ -16,7 +16,7 @@ To get started you need to start Minecraft with Fog World installed once and get
             ├── byg
             └── minecraft
 ```
-Every mod gets it's own folder for the config files, you can see above that Oh The Biomes You'll Go and Biomes O' Plenty have their own folders along with Minecraft.
+Every mod gets it's own folder for the config files, you can see above that Oh The Biomes You'll Go and Biomes O' Plenty have their own folders along with Minecraft. 
 
 ## Modifying the Config Files
 
@@ -72,6 +72,12 @@ If you want to have the same fog settings for every Biome you can create an all_
 ```
 This will make Fog World ignore any other biome configs. 
 
+## Reset the Biome Configs
+To reset the config for a specific biome simply delete the JSON file for that biome and start Minecraft, the JSON file will be regenerated without affecting existing config files. (Do not do this whilst the game is running, it is likely to cause a hard crash!)
+
+To reset all the Biomes simply delete the `biomes` folder and start Minecraft, all the JSON files will be created again.
+(Do not do this whilst the game is running, it is likely to cause a hard crash!)
+
 ## General Config
 Fog World also uses the Forge config system for a few global options these are split between client and common (server).
 It is recommended to use a mod like [Configured](https://www.curseforge.com/minecraft/mc-mods/configured) to set these options in-game.
@@ -92,3 +98,9 @@ Fog Rendering related config options (fogEnabled, fogDensity, fogColorRed, FogCo
 
 Poison Fog related options (poisonousFogEnabled, poisonTicks, poisonDamage) are needed both on the server and the client.
 
+## Troubleshooting
+### I have set a custom config for a biome from mod <em>x<em> and it's not working!
+
+Other mods are able to Override Fog World's fog Rendering during load, you can check if this is the case by looking for a JSON file called `overriden_biomes.json` in the `biomes` directory. Any biome listed in that file will not get custom Fog. 
+
+To find what mod requested the override you can check the latest log file and look for a line like this: `Fog World: Registered Biome Override for "biome". Override requested by mod with modid: "mod"`.
