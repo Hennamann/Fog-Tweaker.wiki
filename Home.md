@@ -6,6 +6,6 @@
 For information on how to use the Biomes config check the [Getting Started with the Config guide](https://github.com/Hennamann/Fog-World/wiki/Getting-Started-with-the-Config).
 
 ### Mod Developers
-For information on integrating your mod and biomes with Fog World check the [Getting Started with Development guide](https://github.com/Hennamann/Fog-World/wiki/Getting-Started-with-Development).
+For information on integrating your mod and biomes with Fog World check the [Mod Integration for Developers page](https://github.com/Hennamann/Fog-World/wiki/Mod-Integration-for-Developers).
 
 
