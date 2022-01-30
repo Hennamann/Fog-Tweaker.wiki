@@ -1,6 +1,4 @@
-```diff
--! NOTE !- This guide only covers the new JSON config system added in the 1.18+ versions of the mod, older versions are no longer supported!
-```
+!NOTE! This guide only covers the new JSON config system added in the 1.18+ versions of the mod, older versions are no longer supported!
 
 ## Generating and Locating the Config Files
 
