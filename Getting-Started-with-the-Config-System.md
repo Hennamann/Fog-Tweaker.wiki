@@ -25,9 +25,7 @@ Each Biomes gets a single JSON file that looks like this:
 {
   "fogEnabled": false,
   "fogDensity": 6.0,
-  "fogColorRed": 0.0,
-  "fogColorGreen": 0.0,
-  "fogColorBlue": 0.0,
+  "fogColor": "#FFFFFF",
   "poisonousFogEnabled": false,
   "poisonTicks": 1200,
   "poisonDamage": 1,
@@ -39,11 +37,7 @@ Each Biomes gets a single JSON file that looks like this:
 
 `fogDensity` Sets the Density or amount of fog in the Biome, the lower the value the more close the fog will be to the player. (NOTE, this is a Float value, meaning that the **.** is important!)
 
-`fogColorRed` Sets the Red color value of the Fog, this can be any number between 0 and 254.
-
-`fogColorGreen` Sets the Green color value of the Fog, this can be any number between 0 and 254.
-
-`fogColorBlue` Sets the Blue color value of the Fog, this can be any number between 0 and 254.
+`fogColor` Sets the color of the fog, needs to be a hexadecimal color value, like #FFFFFF.
 
 `poisonousFogEnabled` Controls whether or not te Biome´s Fog should be poisonous. false/true (This option is dependent on fog being Enabled in the biome.)
 
@@ -61,9 +55,7 @@ If you want to have the same fog settings for every Biome you can create an all_
 {
   "fogEnabled": true,
   "fogDensity": 6.0,
-  "fogColorRed": 128.0,
-  "fogColorGreen": 0.0,
-  "fogColorBlue": 128.0,
+  "fogColor": "#FFFFFF",
   "poisonousFogEnabled": false,
   "poisonTicks": 1200,
   "poisonDamage": 1,
