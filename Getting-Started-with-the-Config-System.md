@@ -3,7 +3,7 @@
 ## Generating and Locating the Config Files
 
 Fog Tweaker allows you to set different Fog options for every biome (including biomes from other mods). This system utilizes JSON.
-To get started you need to start Minecraft with Fog Tweaker installed once, and get to the main menu, this will generate JSON files for each biome inside the `config/fogtweaker/biomes` folder in your Minecraft folder. If you add a mod that adds biomes later configs will be generated for it the first time the mod loads.
+To get started you need to start Minecraft with Fog Tweaker installed once, and get to the main menu, this will generate JSON files for each biome inside the `config/fogtweaker/biomes` folder in your Minecraft folder. If you add a mod that adds new biomes later, configs will be generated for it the first time the mod loads.
 
 ```bash
 .
@@ -57,7 +57,7 @@ in the `particle_types.json` NOTE that you need both the namespace (e.g minecraf
 
 `_comment` This field is not read by Fog Tweaker, it is just there to indicate what biome you are currently editing the config for.
 
-It is currently not advised to edit these configs whilst in-game, especially not if your player character is in the biome your are editing, this is likely to cause a full game crash. This might be resolved in a future version of Fog Tweaker.
+These config files can safely be changed whilst the game is running and it will update in-game without needing to restart the game or your current world.
 
 ## Global Fog Config
 If you want to have the same fog settings for every biome you can create an all_biomes.json file in the root of the biomes directory like this:
