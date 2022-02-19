@@ -1,9 +1,7 @@
-!NOTE! This guide only covers the new JSON config system added in the 1.18+ versions of the mod, older versions are no longer supported!
-
 ## Generating and Locating the Config Files
 
 Fog Tweaker allows you to set different Fog options for every biome (including biomes from other mods). This system utilizes JSON.
-To get started you need to start Minecraft with Fog Tweaker installed once, and get to the main menu, this will generate JSON files for each biome inside the `config/fogtweaker/biomes` folder in your Minecraft folder. If you add a mod that adds new biomes later, configs will be generated for it the first time the mod loads.
+To get started you need to start Minecraft with Fog Tweaker installed once, and load or create a new world, this will generate JSON files for each biome inside the `config/fogtweaker/biomes` folder in your Minecraft folder. If you add a mod that adds new biomes later, configs will be generated for it the first time a world is loaded or created with the new mod installed. On Servers just starting the server should generate biome configs.
 
 ```bash
 .
@@ -16,7 +14,7 @@ To get started you need to start Minecraft with Fog Tweaker installed once, and 
             ├── byg
             └── minecraft
 ```
-Every mod gets it's own folder for the config files, you can see above that Oh The Biomes You'll Go and Biomes O' Plenty have their own folders along with Minecraft. 
+Every mod/namespace gets it's own folder for the config files, you can see above, that "Oh The Biomes You'll Go" and "Biomes O' Plenty" have their own folders along with Minecraft/Vanilla. 
 
 ## Modifying the Config Files
 
@@ -55,7 +53,7 @@ in the `particle_types.json` NOTE that you need both the namespace (e.g minecraf
 
 `poisonDamage` How much damage should the fog do per tick. 
 
-`_comment` This field is not read by Fog Tweaker, it is just there to indicate what biome you are currently editing the config for.
+`_comment` This field is *never* read by Fog Tweaker, it is just there to indicate what biome you are currently editing the config for.
 
 These config files can safely be changed whilst the game is running and it will update in-game without needing to restart the game or your current world.
 
@@ -80,8 +78,7 @@ This will make Fog Tweaker ignore any other biome configs.
 ## Reset the Biome Configs
 To reset the config for a specific biome simply delete the JSON file for that biome and start Minecraft, the JSON file will be regenerated without affecting existing config files. (Do not do this whilst the game is running, it is likely to cause a hard crash!)
 
-To reset all the Biomes simply delete the `biomes` folder and start Minecraft, all the JSON files will be created again.
-(Do not do this whilst the game is running, it is likely to cause a hard crash!)
+To reset all the Biomes simply delete the `biomes` folder and load or create a new world, all the JSON files will be created again.
 
 ## General Config
 Fog Tweaker also uses the Forge config system for a few global options these are split between client and common (server).
