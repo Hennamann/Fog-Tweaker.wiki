@@ -76,7 +76,7 @@ If you want to have the same fog settings for every biome you can create an all_
 This will make Fog Tweaker ignore any other biome configs. 
 
 ## Reset the Biome Configs
-To reset the config for a specific biome simply delete the JSON file for that biome and start Minecraft, the JSON file will be regenerated without affecting existing config files. (Do not do this whilst the game is running, it is likely to cause a hard crash!)
+To reset the config for a specific biome simply delete the JSON file for that biome and restart your current world (or load/create a different world), the JSON file will be regenerated without affecting existing config files.
 
 To reset all the Biomes simply delete the `biomes` folder and load or create a new world, all the JSON files will be created again.
 
