@@ -8,4 +8,6 @@ For information on how to use the Biomes config check the [Getting Started with 
 ### Mod Developers
 For information on integrating your mod and biomes with Fog Tweaker check the [Mod Integration for Developers page](https://github.com/Hennamann/Fog-Tweaker/wiki/Mod-Integration-for-Developers).
 
+For Javadocs check here: https://hennamann.github.io/Fog-Tweaker/ (Currently none of the "API" functions are intended for outside use…)
+
 
